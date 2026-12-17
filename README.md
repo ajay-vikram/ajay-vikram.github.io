@@ -19,8 +19,9 @@ pages and redirects are marked `noindex`; the current site is not.
 
 The current design retains its `portfolio-v2-theme` local-storage key so existing
 theme preferences continue to work independently of the archived site's theme.
-Blogs features the SSM article and writeups on LLM post-training,
-SkillBlenderLC, and ternary CNNs.
+Blogs features a personal essay on AI, human intelligence, and life, the SSM
+article, and writeups on LLM post-training, SkillBlenderLC, and ternary CNNs.
+Standalone essays live in `blogs/`, with reading-layout styles in `assets/css/blog.css`.
 Other project detail pages remain available at their existing URLs.
 
 The research radar uses `assets/data/research-experience.json` as its single
